@@ -1,20 +1,20 @@
 {
-  "name": "dyna_zarr_core",
-  "package": "dyna-zarr-core",
-  "version": "1.0.0",
-  "title": "مكتبة dyna_zarr_core — مكتبة dyna_zarr_core للغة APL للغة APL",
-  "description": "مكتبة dyna_zarr_core للغة APL. كلمات عربية للغة APL تلف حزمة dyna_zarr_core.",
-  "entry": "dyna_zarr_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dyna-zarr-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dyna_zarr_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dyna_zarr_core"
+ "name": "dyna_zarr_core",
+ "package": "dyna-zarr-core",
+ "version": "1.0.0",
+ "title": "مكتبة dyna_zarr_core للغة APL",
+ "description": "مكتبة dyna_zarr_core للغة APL. كلمات عربية للغة APL تلف حزمة dyna_zarr_core.",
+ "entry": "dyna_zarr_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dyna-zarr-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dyna_zarr_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dyna_zarr_core"
 }
